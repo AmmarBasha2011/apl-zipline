@@ -1,0 +1,20 @@
+{
+  "name": "zipline",
+  "package": "zipline-arrow",
+  "version": "1.0.0",
+  "title": "مكتبة zipline للغة APL",
+  "description": "مكتبة zipline للغة APL. كلمات عربية للغة APL تلف حزمة zipline.",
+  "entry": "zipline_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "zipline-arrow"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "zipline"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-zipline"
+}
