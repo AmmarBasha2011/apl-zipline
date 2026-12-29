@@ -1,3 +1,5 @@
+Last updated: 2026-12-26
+
 # مكتبة zipline للغة APL
 
 مكتبة zipline للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `zipline`.
